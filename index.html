@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mitología Car: Camino al Olimpo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <section class="hud">
+      <div class="health-wrap"><span class="heart">♥</span><div class="meter"><i id="healthBar"></i></div></div>
+      <div class="coins">◉ <span id="coins">0</span> dracmas</div>
+      <div class="mission"><strong id="missionTitle">¡Camino al Olimpo!</strong><small id="missionText">Derrota monstruos y alcanza a Zeus.</small></div>
+      <div class="powers">
+        <button class="power lightning" data-power="lightning" title="Rayo de Zeus (Q)">⚡<small>Q</small></button>
+        <button class="power shield" data-power="shield" title="Armadura de Ares (W)">⬡<small>W</small></button>
+        <button class="power moon" data-power="arrows" title="Flechas de Artemisa (E)">☾<small>E</small></button>
+      </div>
+    </section>
+    <canvas id="game" width="1280" height="650" aria-label="Juego Mitología Car"></canvas>
+    <section class="controls"><span>← → o A/D: conducir</span><span>ESPACIO: atacar</span><span>Q/W/E: poderes</span><button id="restart">↻ Reiniciar</button></section>
+    <section class="touch-controls" aria-label="Controles táctiles">
+      <button data-key="arrowleft" aria-label="Mover a la izquierda">◀</button>
+      <button data-action="shoot" aria-label="Atacar">⌁<small>ATACAR</small></button>
+      <button data-key="arrowright" aria-label="Mover a la derecha">▶</button>
+    </section>
+    <div id="overlay" class="overlay">
+      <div class="panel">
+        <p class="laurel">☙ ✦ ❧</p>
+        <h1>MITOLOGÍA CAR</h1>
+        <p>Conduce por las tierras de Grecia, vence a las criaturas legendarias y reclama el poder necesario para desafiar a Zeus.</p>
+        <button id="start">Emprender el viaje</button>
+        <small>Usa teclado o los controles en pantalla</small>
+      </div>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

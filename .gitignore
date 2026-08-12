@@ -1,0 +1,6 @@
+# Metadatos alternativos creados por Windows al descargar archivos
+*:Zone.Identifier
+
+# Caché de Python
+__pycache__/
+*.py[cod]
